@@ -1,0 +1,8 @@
+# Ground truth for accuracy testing. Copy to ground_truth.txt (or run: python -m scripts.validate_seed --template).
+# Format:  figure | current or previous | value | company       (text after # is a comment; empty values are ignored)
+# Figures: revenue, profit_before_tax, net_profit, interest_expense, total_assets, total_equity, current_assets,
+#          current_liabilities, cash, operating_cash_flow, eps   (the unit must match the one printed in the PDF)
+#
+# Type the value exactly as the PDF shows it (commas are fine). Example of the SHAPE only, with made-up numbers:
+# revenue | current | 123456 | ExampleCo
+# net_profit | previous | 23456 | ExampleCo

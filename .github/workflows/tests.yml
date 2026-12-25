@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python check_env.py
+      - run: python -m pytest tests -q
+      - name: End-to-end validation (built-in workspace)
+        run: python -m scripts.e2e_validate
+      - name: Adversarial question set
+        run: python -m scripts.hallucination_eval

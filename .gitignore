@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets and local settings (the app reads .env: never commit it)
+.env
+
+# Runtime data: database, uploaded files, vector store
+/data/*.db
+/data/*.db-*
+/data/uploads/*
+!/data/uploads/.gitkeep
+/data/chroma/
+
+# Third-party annual reports are large and copyrighted: download them with `python -m scripts.fetch_seed`
+/seed_docs/*.pdf
+
+# Node (only needed to edit the React UI; the built bundle static/app.js IS committed)
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+*.part

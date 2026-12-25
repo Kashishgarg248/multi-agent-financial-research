@@ -1,0 +1,146 @@
+@@PAGE 1
+(` crore)
+Note As at 
+March 31, 2025
+As at 
+March 31, 2024
+ASSETS
+Non-current assets
+Property, plant and equipment 10(a) 10,978 9,376 
+Capital work-in-progress 10(a) 1,546 1,564 
+Right-of-use assets 9 9,275 7,886 
+Goodwill 10(b) 1,860 1,832 
+Other intangible assets 10(c) 940 510 
+Financial assets
+Investments 8(a) 275 281 
+Trade receivables
+Billed 8(b) 91 127 
+Unbilled 38 16 
+Loans 8(e) 25 2 
+Other financial assets 8(f) 2,731 3,272 
+Deferred tax assets (net) 17 3,578 3,403 
+Income tax assets (net) 1,569 1,600 
+Other assets 10(d) 3,712 3,596 
+Total non-current assets 36,618 33,465 
+Current assets
+Inventories 10(e) 21 28 
+Financial assets
+Investments 8(a) 30,689 31,481 
+Trade receivables
+Billed 8(b) 50,142 44,434 
+Unbilled 8,904 9,143 
+Cash and cash equivalents 8(c) 8,342 9,016 
+Other balances with banks 8(d) 7,121 4,270 
+Loans 8(e) 9 491 
+Other financial assets 8(f) 2,742 1,703 
+Income tax assets (net) 257 151 
+Other assets 10(d) 14,784 12,267 
+Total current assets 1,23,011 1,12,984
+TOTAL ASSETS 1,59,629 1,46,449
+EQUITY AND LIABILITIES
+Equity
+Share capital 8(m) 362 362 
+Other equity 11 94,394 90,127 
+Equity attributable to shareholders of the Company 94,756 90,489 
+Non-controlling interests 1,015 830 
+Total equity 95,771 91,319 
+Liabilities
+Non-current liabilities
+Financial liabilities
+Lease liabilities 7,838 6,516 
+Other financial liabilities 8(h) 680 365 
+Employee benefit obligations 14 841 686 
+Deferred tax liabilities (net) 17 980 977 
+Unearned and deferred revenue 518 482 
+Total non-current liabilities 10,857 9,026 
+Current liabilities
+Financial liabilities
+Lease liabilities 1,554 1,505 
+Trade payables 8(g) 13,909 9,981 
+Other financial liabilities 8(h) 8,542 8,362 
+Unearned and deferred revenue 4,028 3,640 
+Other liabilities 10(f) 7,188 6,524 
+Provisions 10(g) 180 140 
+Employee benefit obligations 14 4,885 4,519 
+Income tax liabilities (net) 12,715 11,433 
+Total current liabilities 53,001 46,104 
+TOTAL EQUITY AND LIABILITIES 1,59,629 1,46,449
+TATA CONSULTANCY SERVICES LIMITED
+Consolidated Balance Sheet
+NOTES FORMING PART OF CONSOLIDATED FINANCIAL STATEMENTS
+As per our report of even date attached
+For B S R & Co. LLP K Krithivasan Aarthi Subramanian
+Chartered Accountants CEO and Managing Director Director
+Firm's registration no: 101248W/W-100022 DIN: 10106739 DIN: 07121802
+Aniruddha Godbole Samir Seksaria Yashaswin Sheth
+Partner CFO Company Secretary
+Membership No: 105149
+Mumbai, April 10, 2025 Mumbai, April 10, 2025
+For and on behalf of the Board
+@@PAGE 2
+(` crore)
+Note Year ended 
+March 31, 2025
+Year ended 
+March 31, 2024
+Revenue from operations 12 2,55,324 2,40,893
+Other income 13 3,962 4,422 
+TOTAL INCOME 2,59,286 2,45,315
+Expenses
+Employee benefit expenses 14 1,45,788 1,40,131
+Cost of equipment and software licences 15(a) 11,648 3,702 
+Finance costs 16 796 778 
+Depreciation and amortisation expense 5,242 4,985 
+Other expenses 15(b) 30,481 32,764 
+TOTAL EXPENSES 1,93,955 1,82,360
+PROFIT BEFORE EXCEPTIONAL ITEM AND TAX 65,331 62,955 
+Exceptional item
+Settlement of legal claim 20 - 958 
+PROFIT BEFORE TAX 65,331 61,997 
+Tax expense
+Current tax 17 16,910 15,864 
+Deferred tax 17 (376) 34 
+TOTAL TAX EXPENSE 16,534 15,898 
+PROFIT FOR THE YEAR 48,797 46,099 
+TOTAL OTHER COMPREHENSIVE INCOME / (LOSSES) 589 237 
+TOTAL COMPREHENSIVE INCOME FOR THE YEAR 49,386 46,336 
+Earnings per equity share:- Basic and diluted (`) 18 134.19 125.88
+Weighted average number of equity shares 361,80,87,518 364,68,51,755
+TATA CONSULTANCY SERVICES LIMITED
+Consolidated Statement of Profit and Loss
+NOTES FORMING PART OF CONSOLIDATED FINANCIAL STATEMENTS
+As per our report of even date attached
+For B S R & Co. LLP K Krithivasan Aarthi Subramanian
+Chartered Accountants CEO and Managing Director Director
+Firm's registration no: 101248W/W-100022 DIN: 10106739 DIN: 07121802
+Aniruddha Godbole Samir Seksaria Yashaswin Sheth
+Partner CFO Company Secretary
+Membership No: 105149
+Mumbai, April 10, 2025 Mumbai, April 10, 2025
+For and on behalf of the Board
+@@PAGE 3
+(` crore)
+Year ended 
+March 31, 2025
+Year ended 
+March 31, 2024
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit for the year 48,797 46,099 
+Depreciation and amortisation expense 5,242 4,985 
+Tax expense 16,534 15,898 
+Finance costs 796 778 
+Operating profit before working capital changes 67,853 63,709 
+Cash flows generated from operations 64,494 56,827 
+Taxes paid (net of refunds) (15,586) (12,489)
+Net cash flows generated from operating activities 48,908 44,338 
+CASH FLOWS FROM INVESTING ACTIVITIES
+Payment for purchase of property, plant and equipment (2,917) (2,202)
+Payment for purchase of intangible assets (944) (442)
+Net cash flows generated from / (used in) investing activities (2,318) 6,026 
+CASH FLOWS FROM FINANCING ACTIVITIES
+Repayment of lease liabilities 1 (1,664) (1,614)
+Dividend paid (44,864) (25,137)
+Net cash flows used in financing activities (47,438) (48,536)
+Cash and cash equivalents at the end of the year 8,342 9,016 
+TATA CONSULTANCY SERVICES LIMITED
+Consolidated Statement of Cash Flows
