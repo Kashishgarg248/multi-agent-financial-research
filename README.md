@@ -22,7 +22,7 @@ Uploading a document runs Document, Extraction and Red Flag automatically, then 
 Requires **Python 3.11 or newer**.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/Kashishgarg248/multi-agent-financial-research.git
 cd <repo-name>
 
 python -m venv .venv
