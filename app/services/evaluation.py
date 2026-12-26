@@ -448,7 +448,7 @@ def render_html(r: dict) -> str:
             out.append(f"<p><b>Accuracy against supplied values:</b> {acc['correct']} of {acc['cases']} correct ({acc['accuracy_pct']}%)</p>"
                        "<table><tr><th>Document</th><th>Figure</th><th>Period</th><th class='num'>Expected</th><th class='num'>Extracted</th><th>Result</th></tr>")
             out += [f"<tr><td>{_e(x['doc'])}</td><td>{_e(x['label'])}</td><td>{_e(x['period'])}</td><td class='num'>{x['expected']:,.2f}</td>"
-                    f"<td class='num'>{_f(None if x['got'] is None else f'{x['got']:,.2f}')}</td><td>{'correct' if x['correct'] else 'wrong or missing'}</td></tr>" for x in acc["rows"][:40]]
+                    f"<td class='num'>{_f(None if x['got'] is None else format(x['got'], ',.2f'))}</td><td>{'correct' if x['correct'] else 'wrong or missing'}</td></tr>" for x in acc["rows"][:40]]
             out.append("</table>")
         else:
             out.append("<p class='sub'>No ground-truth values were supplied, so only coverage, confidence and traceability are reported.</p>")
